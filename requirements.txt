@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pyjwt
+argon2-cffi
+celery
+redis
+pydantic-settings
+python-dotenv
+pytest
+httpx
